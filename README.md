@@ -11,39 +11,33 @@ This quick-start project demonstrates how to implement row auto height in the [B
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
 **Visual Studio 2026**:
 
 * Checkout this project to a location in your disk.
-* Open the project (`Scheduler_RowAutoHeight.csproj`) file.
+* Open the project (Wasm/Server -> `Scheduler_RowAutoHeight.csproj`) file.
 * Restore the NuGet packages.
 * Run the project.
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
-
-For server,
+* Ensure that you are in the repository root directory where the (Wasm/Server -> `Scheduler_RowAutoHeight.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-cd blazor-scheduler-row-auto-height
-cd Scheduler_Server
 dotnet restore
-dotnet run
 ```
 
-For WASM,
+* Run the application:
 
 ```bash
-cd blazor-scheduler-row-auto-height
-cd Scheduler_Wasm
-dotnet restore
 dotnet run
 ```
 
@@ -55,9 +49,9 @@ Open the URL displayed in the terminal after the application starts.
 - **Blazor Scheduler Getting Started:** https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
 - **Row Auto Height Documentation:** https://help.syncfusion.com/scheduler-sdk/blazor/schedule/row-auto-height
 
-## Online Examples
+## Online example
 
-View live examples: https://blazor.syncfusion.com/demos/scheduler/adaptive-rows?theme=fluent2
+View live example: https://blazor.syncfusion.com/demos/scheduler/adaptive-rows?theme=fluent2
 
 ## Support
 
