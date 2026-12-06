@@ -1,10 +1,10 @@
-﻿@page "/"
+@page "/"
 
 @using Syncfusion.Blazor.Schedule
 
 <SfSchedule TValue="AppointmentData" Height="650px" EnableAutoRowHeight="true" @bind-SelectedDate="@CurrentDate">
+    <ScheduleEventSettings DataSource="@DataSource"></ScheduleEventSettings>
     <ScheduleViews>
-        <ScheduleEventSettings DataSource="@DataSource"></ScheduleEventSettings>
         <ScheduleView Option="View.Month"></ScheduleView>
         <ScheduleView Option="View.TimelineWeek"></ScheduleView>
         <ScheduleView Option="View.TimelineMonth"></ScheduleView>
